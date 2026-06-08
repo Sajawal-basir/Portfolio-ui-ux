@@ -38,7 +38,7 @@ const Navbar = () => {
       animate={{ y: 0 }}
       transition={{ duration: 0.5 }}
     >
-      <div className="logo">Sajawal.dev</div>
+      <div className="logo">Sajawal UX</div>
 
       {/* Desktop & Mobile Menu */}
       <ul className={`nav-links ${menuOpen ? "open" : ""}`}>

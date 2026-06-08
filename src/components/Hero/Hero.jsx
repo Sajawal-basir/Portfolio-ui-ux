@@ -25,7 +25,7 @@ const Hero = () => {
             Hi, I'm <span>Sajawal</span>
           </motion.h1>
           <motion.p variants={textVariant}>
-            Frontend Developer | React.js
+            Creative UI | UX Designer
           </motion.p>
           <motion.a
             href="#projects"

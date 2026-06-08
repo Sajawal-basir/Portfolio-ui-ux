@@ -2,57 +2,82 @@ import React from "react";
 import { motion } from "framer-motion";
 import "./Projects.scss";
 
-// Example projects array
 const projects = [
   {
-    name: "Real Estate Website",
-    description: "A modern real estate website built with React.js and SCSS.",
-    tech: "React.js | SCSS | Framer Motion",
-    link: "https://real-estate-ten-woad.vercel.app/",
+    name: "Furniture Store",
+    description: "A minimalist furniture e-commerce platform designed in Figma featuring clean grids, modern layouts, and a seamless shopping experience.",
+    tech: "UI/UX Design · High-Fidelity Prototyping",
+    emoji: "🛋️",
+    link: "https://www.figma.com/design/nIxo4sxBELUE6zsX0yu1ea/eCommerce-Website-%7C-Web-Page-Design-%7C-UI-KIT-%7C-Interior-Landing-Page--Community-?node-id=0-1&t=rBCuJp3G2YerU9tv-1",
   },
   {
-    name: "Portfolio Website",
-    description: "Personal portfolio website with smooth animations.",
-    tech: "React.js | Framer Motion | CSS",
-    link: "https://sajawalbasir-portfolio-web.vercel.app/",
+    name: "Loom & Luxe Collection",
+    description: "A minimalist fashion e-commerce platform designed in Figma with soft UI aesthetics, clean grids, and modern mobile layouts.",
+    tech: "Mobile UI Design · Soft UI Aesthetics",
+    emoji: "👗",
+    link: "https://www.figma.com/design/TpbmAYMGtx0AGNF3NRQ8V0/free-ecommerce-minimal-template--Community-?node-id=0-1&t=hZEA0bHwPqdaOXkM-1",
   },
-  // {
-  //   name: "E-commerce App",
-  //   description: "Full-featured e-commerce application with cart and payment integration.",
-  //   tech: "React.js | Redux | Stripe API",
-  //   link: "#",
-  // },
   {
-    name: "Edusity",
-    description: "Full-featured e-commerce application with cart and payment integration.",
-    tech: "React.js | Redux | Stripe API",
-    link: "https://edusity-woad-two.vercel.app/",
+    name: "AuraFit",
+    description: "A premium gym training and habit-building app designed in Figma. Features motivating dashboards, clean user flows, and a bold dark theme.",
+    tech: "UI/UX Design · Wireframing · User Flows",
+    emoji: "💪",
+    link: "https://www.figma.com/design/8lU9DU6CeucE4MbQMjl8zm/Fitness-App?node-id=0-1&t=hZEA0bHwPqdaOXkM-1",
   },
-  
+  {
+    name: "NetDrop",
+    description: "A minimalist tennis apparel and equipment storefront designed in Figma with sharp product layouts and intuitive navigation.",
+    tech: "UI/UX Design · High-Fidelity Prototyping",
+    emoji: "🎾",
+    link: "https://www.figma.com/design/ls85tSLvRULF1ZKBY1DVTV/Dashboard-Tennis--Community-?node-id=1-4&t=hZEA0bHwPqdaOXkM-1",
+  },
+  {
+    name: "FreshDaily",
+    description: "A minimalist food delivery and restaurant discovery app designed in Figma with clean card layouts and smooth user journeys.",
+    tech: "UI/UX Design · Wireframing · User Flows",
+    emoji: "🍱",
+    link: "https://www.figma.com/design/yfAxsvwPCplfVczx1toPT3/Fooder-UI-Kit?node-id=37-82&t=hZEA0bHwPqdaOXkM-1",
+  },
 ];
 
 const Projects = () => {
   return (
     <section className="projects-container" id="projects">
-      <h2>My Projects</h2>
+      <motion.div
+        className="section-header"
+        initial={{ opacity: 0, y: -20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6 }}
+        viewport={{ once: true }}
+      >
+        <h2>My Projects</h2>
+        <p className="section-sub">
+          Selected UI/UX work — click any project to view the full Figma design
+        </p>
+      </motion.div>
+
       <div className="projects-grid">
         {projects.map((project, index) => (
-          <motion.div
+          <motion.a
+            href={project.link}
+            target="_blank"
+            rel="noopener noreferrer"
             className="project-card"
             key={project.name}
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: index * 0.2 }}
+            transition={{ duration: 0.5, delay: index * 0.1 }}
             viewport={{ once: true }}
-            whileHover={{ scale: 1.05, rotateY: 5, rotateX: 3 }}
+            whileHover={{ y: -8 }}
           >
+            <div className="card-emoji">{project.emoji}</div>
             <h3>{project.name}</h3>
             <p>{project.description}</p>
-            <span>{project.tech}</span>
-            <a href={project.link} className="project-link">
-              View Project
-            </a>
-          </motion.div>
+            <span className="tech-tag">{project.tech}</span>
+            <div className="view-link">
+              View on Figma →
+            </div>
+          </motion.a>
         ))}
       </div>
     </section>

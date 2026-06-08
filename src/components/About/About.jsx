@@ -14,12 +14,17 @@ const About = () => {
         >
           <h2>About Me</h2>
           <p>
-            I’m <span>Sajawal</span>, a passionate <span>Frontend Developer</span> 
-            who loves building modern, animated, and user-friendly web interfaces.
+            Hi, I'm <span>Sajawal</span> — I design digital experiences that make sense.
           </p>
           <p>
-            I focus on writing clean code, crafting smooth animations, and
-            delivering responsive designs that feel premium and interactive.
+            I am a UI/UX Designer dedicated to turning complex problems into simple,
+            beautiful, and intuitive interfaces. I believe that great design isn't
+            just about how it looks — it's about how it works.
+          </p>
+          <p>
+            From deep-dive user research and wireframing to pixel-perfect high-fidelity
+            mockups, I handle the entire design lifecycle to ensure every tap, click,
+            and swipe is intentional.
           </p>
         </motion.div>
 
@@ -30,18 +35,27 @@ const About = () => {
           transition={{ duration: 0.8 }}
         >
           <div className="card">
-            <h3>Clean Code</h3>
-            <p>Readable, scalable, and maintainable React code.</p>
+            <div className="card-icon">🎯</div>
+            <h3>User-Centered</h3>
+            <p>Every design decision starts with the user. I conduct research to understand real needs before touching Figma.</p>
           </div>
 
           <div className="card">
-            <h3>Modern UI</h3>
-            <p>Dark themes, gradients, and advanced animations.</p>
+            <div className="card-icon">🔬</div>
+            <h3>Research-Driven</h3>
+            <p>Wireframes, user flows, and prototypes tested and validated before moving to high-fidelity designs.</p>
           </div>
 
           <div className="card">
-            <h3>Performance</h3>
-            <p>Optimized components and smooth interactions.</p>
+            <div className="card-icon">✨</div>
+            <h3>Visual Precision</h3>
+            <p>Pixel-perfect layouts with consistent spacing, typography, and color systems that scale across platforms.</p>
+          </div>
+
+          <div className="card">
+            <div className="card-icon">📱</div>
+            <h3>Mobile-First</h3>
+            <p>Designs built for mobile from the ground up, then adapted to web — the right way to think about responsive UI.</p>
           </div>
         </motion.div>
 
