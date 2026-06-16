@@ -50,7 +50,7 @@ const Projects = () => {
         transition={{ duration: 0.6 }}
         viewport={{ once: true }}
       >
-        <h2>My Projects</h2>
+        <h2>Projects</h2>
         <p className="section-sub">
           Selected UI/UX work — click any project to view the full Figma design
         </p>

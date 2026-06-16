@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { FaGithub, FaLinkedin,  FaFacebook, FaWhatsapp } from "react-icons/fa";
+import { FaEnvelope, FaGithub, FaInbox, FaLinkedin, } from "react-icons/fa";
 import "./Footer.scss";
 
 const Footer = () => {
@@ -14,7 +14,7 @@ const Footer = () => {
     >
       <div className="footer-content">
         <h3>Sajawal</h3>
-        <p>© 2025 All rights reserved.</p>
+        <p>© 2026 All rights reserved.</p>
         <div className="social-icons">
           <a href="https://github.com/Sajawal-basir" target="_blank" rel="noreferrer">
             <FaGithub />
@@ -23,7 +23,7 @@ const Footer = () => {
             <FaLinkedin />
           </a>
           <a href="https://www.facebook.com/sajawal.basir.9?checkpoint_src=any" target="_blank" rel="noreferrer">
-            <FaFacebook/>
+            <FaEnvelope/>
           </a>
         </div>
       </div>

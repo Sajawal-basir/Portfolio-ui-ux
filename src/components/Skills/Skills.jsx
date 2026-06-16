@@ -13,9 +13,7 @@ const skills = [
 
 const tools = [
   { name: "Figma", icon: "🖼️" },
-  { name: "Adobe XD", icon: "📋" },
-  { name: "Photoshop", icon: "🖌️" },
-  { name: "Illustrator", icon: "✏️" },
+  { name: "Canva", icon: "✏️" },
   { name: "Prototyping", icon: "🔄" },
   { name: "Design Systems", icon: "📦" },
 ];
@@ -29,7 +27,7 @@ const Skills = () => {
         transition={{ duration: 0.6 }}
         viewport={{ once: true }}
       >
-        My Skills
+        Skills
       </motion.h2>
 
       <div className="skills-grid">
