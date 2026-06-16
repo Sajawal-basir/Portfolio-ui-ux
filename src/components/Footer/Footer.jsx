@@ -22,7 +22,7 @@ const Footer = () => {
           <a href="https://www.linkedin.com/in/sajawal-basir-70a9ba296?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noreferrer">
             <FaLinkedin />
           </a>
-          <a href="https://www.facebook.com/sajawal.basir.9?checkpoint_src=any" target="_blank" rel="noreferrer">
+          <a href="mailto:sajawalbasir993@gmail.com" target="_blank" rel="noreferrer">
             <FaEnvelope/>
           </a>
         </div>
