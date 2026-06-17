@@ -16,9 +16,9 @@ const Footer = () => {
         <h3>Sajawal</h3>
         <p>© 2026 All rights reserved.</p>
         <div className="social-icons">
-          <a href="https://github.com/Sajawal-basir" target="_blank" rel="noreferrer">
+          {/* <a href="https://github.com/Sajawal-basir" target="_blank" rel="noreferrer">
             <FaGithub />
-          </a>
+          </a> */}
           <a href="https://www.linkedin.com/in/sajawal-basir-70a9ba296?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noreferrer">
             <FaLinkedin />
           </a>
