@@ -4,7 +4,14 @@ import "./Projects.scss";
 
 const projects = [
   {
-    name: "Furniture Store",
+    name: "Carma",
+    description: "Designed Carma, a ride management application focused on smooth booking, real-time ride tracking, and an intuitive user experience with clean and modern UI in Figma..",
+    tech: "UI/UX Design · High-Fidelity Prototyping · Ride Management App",
+    emoji: "🚗",
+    link: "https://www.figma.com/design/AOYSDg7gX95iahhnaIMO6O/-CARMA--Final-Year-Project-Design?node-id=1-3&t=HQiOoaiejVhVRout-1",
+  },
+  {
+    name: "Furniro",
     description: "A minimalist furniture e-commerce platform designed in Figma featuring clean grids, modern layouts, and a seamless shopping experience.",
     tech: "UI/UX Design · High-Fidelity Prototyping",
     emoji: "🛋️",
